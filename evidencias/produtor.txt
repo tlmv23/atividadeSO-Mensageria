@@ -1,0 +1,22 @@
+﻿Enviada R-001; MessageId=de0c47bc-e5ac-45bc-9326-5a62d2da2ed3
+Enviada R-002; MessageId=3e4f023b-bced-4e3a-85ed-ad271826eebc
+Enviada R-003; MessageId=0c0dae96-6563-4a1e-ac15-ff5f46676701
+Enviada R-004; MessageId=b764ec11-9ed2-4452-8582-f0114a8f51de
+Enviada R-005; MessageId=a24e3ff4-54a0-430d-9ea7-f904d2df5f57
+Enviada R-006; MessageId=6302d3dc-23c8-412c-807a-93a7b9aabf94
+Enviada R-007; MessageId=e366252f-d860-4398-b585-eb59d7e9c0cd
+Enviada R-008; MessageId=27ba38ec-8c83-49c9-bbcf-90d9bbef3709
+Enviada R-009; MessageId=daa2b0e3-6b93-43f2-bbd1-670116ce10ca
+Enviada R-010; MessageId=7997a9a0-549b-4c8a-ab22-4763f6065061
+Enviada R-011; MessageId=f6d93082-77a3-4130-8676-fe85f3a2f879
+Enviada R-012; MessageId=0ce4f711-ad3b-4e52-8033-7d489152f28f
+Enviada R-013; MessageId=3d4b2960-6acb-46a3-ba27-65ee08641440
+Enviada R-014; MessageId=295317da-ff04-446a-be18-717920b1e0a2
+Enviada R-015; MessageId=ed4e2b30-7a24-4f7f-8791-c42eff8495e1
+Enviada R-016; MessageId=3913ba2a-e244-458e-9f8a-398753b4ce81
+Enviada R-017; MessageId=be0980ad-dd93-4e1b-bbe7-049007eb378d
+Enviada R-018; MessageId=2d8db709-01ee-45e2-ab6e-d7118c868f42
+Enviada R-019; MessageId=903fc131-768e-45a1-9ec3-1dbb8c7f4d8b
+Enviada R-020; MessageId=1a9e97a9-206d-40f9-a4d0-ad3398525e50
+Enviada invalida; MessageId=4f4bdf65-a001-4093-88fe-9a31a3f9496c
+Total: 21 mensagens (20 validas e 1 invalida).

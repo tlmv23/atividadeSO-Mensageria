@@ -1,0 +1,2 @@
+﻿guias: VisibilityTimeout=15s; disponiveis=0; em processamento=0
+guias-dlq: VisibilityTimeout=30s; disponiveis=1; em processamento=0

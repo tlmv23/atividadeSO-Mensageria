@@ -1,0 +1,24 @@
+2026-11-28T10:52:50-03:00 Consumidor iniciado; PID=25604; duracao=75s
+2026-11-28T10:52:52-03:00 PID=25604 guia G-R-002 hospital=H-Recife
+2026-11-28T10:52:52-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:52-03:00 PID=25604 guia G-R-004 hospital=H-Recife
+2026-11-28T10:52:52-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:52-03:00 PID=25604 guia G-R-006 hospital=H-Recife
+2026-11-28T10:52:52-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:52-03:00 PID=25604 guia G-R-008 hospital=H-Recife
+2026-11-28T10:52:52-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:53-03:00 PID=25604 guia G-R-010 hospital=H-Recife
+2026-11-28T10:52:53-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:53-03:00 PID=25604 guia G-R-012 hospital=H-Recife
+2026-11-28T10:52:53-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:53-03:00 PID=25604 guia G-R-014 hospital=H-Recife
+2026-11-28T10:52:53-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:53-03:00 PID=25604 guia G-R-016 hospital=H-Recife
+2026-11-28T10:52:53-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:53-03:00 PID=25604 guia G-R-018 hospital=H-Recife
+2026-11-28T10:52:53-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:52:53-03:00 PID=25604 guia G-R-020 hospital=H-Recife
+2026-11-28T10:52:53-03:00 ACK; ReceiptHandle confirmado; tentativa=1
+2026-11-28T10:53:08-03:00 FALHA; mensagem mantida na fila; tentativa=2; erro=mensagem sem requisicaoId
+2026-11-28T10:53:23-03:00 FALHA; mensagem mantida na fila; tentativa=3; erro=mensagem sem requisicaoId
+2026-11-28T10:54:05-03:00 Consumidor encerrado; PID=25604
