@@ -74,14 +74,6 @@ Os testes verificam o lote produzido, a validação, que mensagens inválidas n�
 
 > **Antes de entregar:** confira se a divisão do item 2 corresponde aos seus próprios logs e escreva as respostas com suas palavras, conforme solicitado na atividade. Não declare resultados que não tenha observado.
 
-## Roteiro do vídeo (até 3 minutos)
-
-1. (0:00–0:25) Mostre `docker compose ps` e `python .\verificar_fila.py`, destacando o timeout de 15 s.
-2. (0:25–0:45) Mostre o produtor enviando as 21 mensagens.
-3. (0:45–1:45) Mostre os dois terminais, seus PIDs e guias divididas entre eles; destaque que cada `ACK` vem após o processamento.
-4. (1:45–2:30) Mostre a mensagem inválida sem `requisicaoId`, o contador subindo após o timeout e a DLQ com uma mensagem.
-5. (2:30–3:00) Resuma que Standard não garante ordem e que a confirmação só ocorre depois do processamento.
-
 ## Uso de IA
 
 Usei o assistente de IA **Copilot SDK no VS Code** para estruturar os scripts, testes e documentação e revisar a explicação dos conceitos. Os testes automatizados verificam a ordem processamento/ACK e o tratamento da mensagem inválida. A execução integrada do ElasticMQ precisa ser feita localmente com o Docker Desktop em execução; valide as evidências e ajuste a descrição da divisão dos pedidos após observar seus próprios resultados.
